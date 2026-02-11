@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Harsh Nag</h1>
+<h3 align="center">B.Tech CSE | DSA Practitioner | Cybersecurity Enthusiast</h3>
 
-<!--
-**HarshNag1/HarshNag1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🔭 Currently building strong DSA foundations (PEP-DSA-2026)
+- 🌱 Learning Advanced Data Structures & Algorithms
+- 🔐 Interested in Cybersecurity & System-Level Concepts
+- 🎯 Goal: Crack top product-based companies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+- 💻 C++
+- 🐍 Python
+- 🧠 Data Structures & Algorithms
+- 🔐 Cybersecurity Fundamentals
+
+---
+
+## 📊 GitHub Stats
+![Harsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=HarshNag1&show_icons=true&theme=tokyonight)
